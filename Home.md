@@ -1,1 +1,1 @@
-Welcome to the chrome-dont-add-custom-search-engines wiki!
+- [Sites known to be added as custom search engines](https://github.com/gregsadetsky/chrome-dont-add-custom-search-engines/wiki/Sites-known-to-be-added-as-custom-search-engines)
