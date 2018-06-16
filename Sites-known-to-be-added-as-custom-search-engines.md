@@ -1,7 +1,7 @@
 
 domain/page | note | reported by | report date | broken in master?
 -- | -- | -- | -- | --
-aol.com | | gregsadetsky | 28/4/2018 | ?
+aol.com | `location.pathname != '/'` where the forms need to be spoiled | gregsadetsky | 28/4/2018 | ?
 bleepingcomputer.com | | cxw42 | 26/03/2018 | ?
 devwrench.wordpress.com | Because of OSD XML | cxw42 | 16/6/2018
 en.cppreference.com | | cxw42 | 26/03/2018 | ?
