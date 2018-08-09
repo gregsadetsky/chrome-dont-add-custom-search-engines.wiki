@@ -14,5 +14,6 @@ montreal.craigslist.ca | | gregsadetsky | 26/03/2018 | ?
 perldoc.perl.org | | cxw42 | 26/03/2018 | 
 pouet.net | because action="search.php" in the HTML, so it doesn't match the selector | cxw42 | 26/03/2018 | 
 stackoverflow.com | | cxw42 | 16/6/2018
+yandex.ru | | https://github.com/shadowlmd | 13/7/2018 ([#16](https://github.com/gregsadetsky/chrome-dont-add-custom-search-engines/issues/16)) |
 
 Also reported by [Lee Hodsdon](https://plus.google.com/107881745055522061969) on 7/1/2018 against v0.0.1 (but not known to be tested with newer versions): yahoo.com, bing.com, ask.com, fleetfarm.com, gasbuddy.com, menards.com, 800notes.com, amazon.zom, bestbuy.com, ebay, and newegg.com.
