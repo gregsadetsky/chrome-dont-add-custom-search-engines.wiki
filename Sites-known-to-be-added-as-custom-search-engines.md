@@ -1,16 +1,20 @@
 
-domain/page | note | reported by | report date | broken in master?
+domain/page (minus `www`) | note | reported by | report date (d/m/y) | broken in master?
 -- | -- | -- | -- | --
+abra-electronics.com | | gregsadetsky | 9/1/2019
 aol.com | `location.pathname != '/'` where the forms need to be spoiled | gregsadetsky | 28/4/2018 | Y
 bleepingcomputer.com | | cxw42 | 26/03/2018 | 
 devwrench.wordpress.com | Because of OSD XML | cxw42 | 16/6/2018
+duckduckgo.com | See #18, #20 | Procyon-b | 22/8/2018 
 en.cppreference.com | | cxw42 | 26/03/2018 | 
 facebook.com | | gregsadetsky | 28/4/2018 | ?
 files.scene.org | | cxw42 | 16/6/2018
 gcmap.com | | cxw42 | 26/03/2018 | 
 github.com | | cxw42 | 16/6/2018
 kijiji.ca | | gregsadetsky | 26/03/2018 | 
+linguee.com | | gregsadetsky | 9/1/2019
 montreal.craigslist.ca | | gregsadetsky | 26/03/2018 | ?
+nytimes.com | | gregsadetsky | 9/1/2019
 perldoc.perl.org | | cxw42 | 26/03/2018 | 
 pouet.net | because action="search.php" in the HTML, so it doesn't match the selector | cxw42 | 26/03/2018 | 
 stackoverflow.com | | cxw42 | 16/6/2018
