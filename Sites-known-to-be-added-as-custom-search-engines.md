@@ -13,6 +13,7 @@ Since GitHub tables can't include `|` in the text, URLs with pipe characters are
 Query URL | Note | Reported by | Report date (d/m/y) | Broken in master?
 -- | -- | -- | -- | --
 abra-electronics.com | | gregsadetsky | 9/1/2019
+https://www.advice.co.th/search?keyword=%s | | Incog5 | #26
 aol.com | `location.pathname != '/'` where the forms need to be spoiled | gregsadetsky | 28/4/2018 | Y
 bleepingcomputer.com | | cxw42 | 26/03/2018 | 
 https://demozoo.org/search/?q=%s&category= | | cxw42 | 9/2/2019
@@ -26,6 +27,7 @@ www.gcmap.com | | cxw42 | 26/03/2018 |
 https://github.com/search?q=%s&ref=opensearch | | cxw42 | 16/6/2018
 https://www.google.com/search?safe=active&tbm=isch&q=%s | Google Images | cxw42 | 9/2/2019
 https://www.google.de/search?q=%s | | cxw42 | 9/2/2019
+https://www.homepro.co.th/homePro/th/search/?selectedView=listView&text=%s | | Incog5 | #26
 kijiji.ca | | gregsadetsky | 26/03/2018 | 
 https://dict.leo.org/german-english/%s | | cxw42 | 9/2/2019
 www.linguee.com | | gregsadetsky | 9/1/2019
