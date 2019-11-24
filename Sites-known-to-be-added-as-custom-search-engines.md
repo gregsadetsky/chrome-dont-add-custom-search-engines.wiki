@@ -16,6 +16,7 @@ abra-electronics.com | | gregsadetsky | 9/1/2019
 https://www.advice.co.th/search?keyword=%s | | Incog5 | #26
 aol.com | `location.pathname != '/'` where the forms need to be spoiled | gregsadetsky | 28/4/2018 | Y
 bleepingcomputer.com | | cxw42 | 26/03/2018 | 
+http://www.brico.be/ | | Procyon-b | 27/09/2019
 https://demozoo.org/search/?q=%s&category= | | cxw42 | 9/2/2019
 https://devwrench.wordpress.com/?s=%s | Because of OSD XML | cxw42 | 16/6/2018
 https://duckduckgo.com/?q=%s | See #18, #20 | Procyon-b | 22/8/2018 
